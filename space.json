@@ -1,0 +1,8 @@
+{
+  "description": "An English vocabulary and course learning app for Chinese learners.",
+  "entry": "client/dist/index.html",
+  "name": "英语单词学习应用",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ying-yu-dan-ci-xue-xi-ying-yong"
+}

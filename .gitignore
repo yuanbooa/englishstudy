@@ -1,0 +1,32 @@
+# Dependencies & build output
+node_modules/
+client/dist/
+client/dist-cvm/
+server/dist/
+.space-build/
+.space-build-cvm/
+.space-build-cloudflare/
+.harness/
+audits/
+.bun-cache/
+__pycache__/
+*.tsbuildinfo
+.tsbuildinfo*
+
+# Personal data & secrets — never commit
+app.db
+app.db-wal
+app.db-shm
+*.db
+*.sqlite
+blobs/
+.env
+.env.*
+*.pem
+*.key
+
+# Generated binary assets (regenerate: scripts/generate-word-audio.py,
+# scripts/pack-source.py) — not stored in git
+client/src/assets/audio-us/*.bin
+client/src/assets/english-learning-app-source.zip
+icon.webp

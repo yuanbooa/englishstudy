@@ -1,0 +1,465 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  /* Android window-size classes: sm = large phone / foldable / small tablet
+     (600–839), md = tablet (>=840, navigation rail + two panes),
+     lg = large tablet / landscape (>=1280). Width-driven, so split-screen
+     and foldable window changes reflow the same way. */
+  --breakpoint-sm: 600px;
+  --breakpoint-md: 840px;
+  --breakpoint-lg: 1280px;
+  --breakpoint-xl: 1600px;
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 24px;
+  --text-xl: 20px;
+  --text-xl--line-height: 25px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 30px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 42px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+/*
+ * Apple HIG design system.
+ * Light: grouped background #F2F2F7, white cards, system blue #007AFF,
+ * labels black / secondary rgba(60,60,67,.6), hairline separators.
+ * Dark: black grouped background, #1C1C1E cards, system blue #0A84FF.
+ * 生/熟 confidence colors are the iOS system red / orange / green family.
+ */
+:root {
+  color-scheme: light dark;
+  --bg: #f2f2f7;
+  --surface: #ffffff;
+  --surface-alt: rgba(120, 120, 128, 0.12);
+  --fill: rgba(120, 120, 128, 0.12);
+  --fill-strong: rgba(120, 120, 128, 0.2);
+  --text: #000000;
+  --dim: rgba(60, 60, 67, 0.72);
+  --tertiary: rgba(60, 60, 67, 0.5);
+  --border: rgba(60, 60, 67, 0.12);
+  --accent: #0066d6;
+  --accent-soft: rgba(0, 102, 214, 0.12);
+  --on-accent: #ffffff;
+  --green: #1a7434;
+  --green-fill: #34c759;
+  --green-soft: rgba(52, 199, 89, 0.14);
+  --danger: #d70015;
+  --danger-fill: #ff3b30;
+  --danger-soft: rgba(255, 59, 48, 0.12);
+  --amber: #b25000;
+  --amber-fill: #ff9500;
+  --amber-soft: rgba(255, 149, 0, 0.15);
+  --blue: #0066d6;
+  --material: rgba(249, 249, 249, 0.82);
+  /* Phonics syllable columns: alternating slate / steel-blue syllables,
+     accent-blue core vowel combination, stress underlines. */
+  --syl-a: #2c2c2e;
+  --syl-b: #5e7f9e;
+  --phonics-core: #0066d6;
+  --stress-2: rgba(94, 127, 158, 0.55);
+  /* Morphology breakdown blocks: prefix amber / root teal / suffix brick. */
+  --morph-prefix: #9a6200;
+  --morph-prefix-bg: rgba(255, 176, 32, 0.16);
+  --morph-root: #0b6e63;
+  --morph-root-bg: rgba(20, 184, 166, 0.14);
+  --morph-suffix: #b23a2e;
+  --morph-suffix-bg: rgba(226, 92, 72, 0.13);
+  --sheet-bg: #f2f2f7;
+  --sheet-card: #ffffff;
+  --segmented-selected: #ffffff;
+  --grabber: rgba(60, 60, 67, 0.4);
+  --radius: 16px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --surface: #1c1c1e;
+    --surface-alt: rgba(120, 120, 128, 0.24);
+    --fill: rgba(120, 120, 128, 0.24);
+    --fill-strong: rgba(120, 120, 128, 0.36);
+    --text: #ffffff;
+    --dim: rgba(235, 235, 245, 0.72);
+    --tertiary: rgba(235, 235, 245, 0.5);
+    --border: rgba(84, 84, 88, 0.45);
+    --accent: #0a84ff;
+    --accent-soft: rgba(10, 132, 255, 0.22);
+    --on-accent: #ffffff;
+    --green: #30d158;
+    --green-fill: #30d158;
+    --green-soft: rgba(48, 209, 88, 0.2);
+    --danger: #ff453a;
+    --danger-fill: #ff453a;
+    --danger-soft: rgba(255, 69, 58, 0.2);
+    --amber: #ff9f0a;
+    --amber-fill: #ff9f0a;
+    --amber-soft: rgba(255, 159, 10, 0.2);
+    --blue: #0a84ff;
+    --material: rgba(22, 22, 24, 0.78);
+    --syl-a: #f2f2f7;
+    --syl-b: #93b4d4;
+    --phonics-core: #409cff;
+    --stress-2: rgba(147, 180, 212, 0.55);
+    --morph-prefix: #ffcf6b;
+    --morph-prefix-bg: rgba(255, 176, 32, 0.2);
+    --morph-root: #5eead4;
+    --morph-root-bg: rgba(20, 184, 166, 0.2);
+    --morph-suffix: #ffa294;
+    --morph-suffix-bg: rgba(226, 92, 72, 0.22);
+    --sheet-bg: #1c1c1e;
+    --sheet-card: #2c2c2e;
+    --segmented-selected: #636366;
+    --grabber: rgba(235, 235, 245, 0.4);
+  }
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
+    "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  letter-spacing: -0.01em;
+  font-size: 16px;
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* English headwords & examples read like a dictionary page (New York style). */
+.headword {
+  font-family: Georgia, "New York", "Times New Roman", "Songti SC", serif;
+  letter-spacing: 0;
+}
+
+.ipa {
+  font-family: "Charis SIL", "Doulos SIL", Georgia, serif;
+  letter-spacing: 0.01em;
+}
+
+/* Large title, iOS style */
+.large-title {
+  font-size: 34px;
+  line-height: 41px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* 今日页手机首屏：标题略小，给复习日历整卡留出底栏上方空间 */
+@media (max-width: 599px) {
+  .today-title {
+    font-size: 28px;
+    line-height: 34px;
+  }
+}
+
+@media (min-width: 840px) {
+  body {
+    font-size: 17px;
+  }
+  .large-title {
+    font-size: 40px;
+    line-height: 47px;
+  }
+}
+@media (min-width: 1280px) {
+  .large-title {
+    font-size: 44px;
+    line-height: 51px;
+  }
+}
+
+/* Frosted-glass material for tab bar / sticky decision area / nav */
+.material {
+  background: var(--material);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+}
+
+/* Hairline separators */
+.hairline-t {
+  border-top: 0.5px solid var(--border);
+}
+.hairline-b {
+  border-bottom: 0.5px solid var(--border);
+}
+
+/* Bottom four-grade bar （忘了/模糊/记得/秒懂）: pastel tile + deep
+   same-hue label, per the reference. 生/熟 marks use a deeper step of
+   the same pastel so button and mark always agree. */
+.quad-again {
+  background: #ffe9ee;
+  color: #b4233a;
+  box-shadow: inset 0 0 0 1px rgba(180, 35, 58, 0.14);
+}
+.quad-hard {
+  background: #fff6d6;
+  color: #8a5a00;
+  box-shadow: inset 0 0 0 1px rgba(138, 90, 0, 0.16);
+}
+.quad-good {
+  background: #e7f0fe;
+  color: #1d5fc4;
+  box-shadow: inset 0 0 0 1px rgba(29, 95, 196, 0.14);
+}
+.quad-easy {
+  background: #e2f6e8;
+  color: #147a3d;
+  box-shadow: inset 0 0 0 1px rgba(20, 122, 61, 0.16);
+}
+/* Current-state ring on a grade tile (after the tile shadows above). */
+.quad-current {
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+.mark-again {
+  background: #ffc2cc;
+  color: #8f1230;
+}
+.mark-hard {
+  background: #fde68a;
+  color: #7c4a00;
+}
+.mark-good {
+  background: #bfdbfe;
+  color: #1e4fa3;
+}
+.mark-easy {
+  background: #a7e8bd;
+  color: #0f5c2e;
+}
+
+@media (prefers-color-scheme: dark) {
+  .quad-again {
+    background: rgba(255, 69, 96, 0.22);
+    color: #ffb3c1;
+    box-shadow: inset 0 0 0 1px rgba(255, 179, 193, 0.25);
+  }
+  .quad-hard {
+    background: rgba(255, 204, 0, 0.18);
+    color: #ffe08a;
+    box-shadow: inset 0 0 0 1px rgba(255, 224, 138, 0.25);
+  }
+  .quad-good {
+    background: rgba(10, 132, 255, 0.25);
+    color: #9ecbff;
+    box-shadow: inset 0 0 0 1px rgba(158, 203, 255, 0.28);
+  }
+  .quad-easy {
+    background: rgba(48, 209, 88, 0.22);
+    color: #8ff0b3;
+    box-shadow: inset 0 0 0 1px rgba(143, 240, 179, 0.25);
+  }
+  .mark-again {
+    background: rgba(255, 69, 96, 0.45);
+    color: #ffe0e6;
+  }
+  .mark-hard {
+    background: rgba(255, 204, 0, 0.42);
+    color: #fff3c4;
+  }
+  .mark-good {
+    background: rgba(10, 132, 255, 0.5);
+    color: #e0efff;
+  }
+  .mark-easy {
+    background: rgba(48, 209, 88, 0.45);
+    color: #dcffe8;
+  }
+}
+
+/* iOS sheet presentation */
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes sheet-down {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes sheet-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes backdrop-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+.sheet-enter {
+  animation: sheet-up 0.34s cubic-bezier(0.32, 0.72, 0, 1);
+}
+.sheet-exit {
+  animation: sheet-down 0.28s cubic-bezier(0.32, 0.72, 0, 1) forwards;
+}
+.backdrop-enter {
+  animation: backdrop-in 0.3s ease-out;
+}
+/* Tablet: filter becomes a centered dialog, not a bottom sheet */
+@media (min-width: 840px) {
+  .sheet-enter {
+    animation: sheet-pop 0.26s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .sheet-exit {
+    animation: backdrop-out 0.22s ease-in forwards;
+  }
+}
+.backdrop-exit {
+  animation: backdrop-out 0.28s ease-in forwards;
+}
+
+/* iOS activity indicator */
+@keyframes ios-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ios-spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  border: 2.5px solid var(--fill-strong);
+  border-top-color: var(--dim);
+  animation: ios-spin 0.8s linear infinite;
+}
+
+/* iOS switch */
+.ios-switch {
+  position: relative;
+  width: 51px;
+  height: 31px;
+  border-radius: 9999px;
+  background: var(--fill-strong);
+  transition: background-color 0.25s ease;
+  flex-shrink: 0;
+}
+.ios-switch::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 27px;
+  height: 27px;
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.15),
+    0 1px 1px rgba(0, 0, 0, 0.16);
+  transition: transform 0.25s cubic-bezier(0.32, 0.72, 0, 1);
+}
+.ios-switch[aria-checked="true"] {
+  background: var(--green-fill);
+}
+.ios-switch[aria-checked="true"]::after {
+  transform: translateX(20px);
+}
+
+@layer base {
+  button,
+  [role="button"],
+  select,
+  summary,
+  input:not([type="checkbox"], [type="radio"]) {
+    min-height: 3rem; /* Android 48dp touch target */
+  }
+  button {
+    -webkit-tap-highlight-color: transparent;
+    cursor: pointer;
+    transition:
+      opacity 0.15s ease,
+      background-color 0.15s ease,
+      transform 0.12s ease;
+  }
+  button:active:not(:disabled) {
+    opacity: 0.55;
+  }
+  input,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--tertiary);
+  }
+}
+
+/* Wrong spell assembly: brief shake, wrong blocks auto-return. */
+@keyframes shake-x {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+.shake {
+  animation: shake-x 0.28s ease-in-out 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shake {
+    animation: none;
+  }
+  .sheet-enter,
+  .sheet-exit,
+  .backdrop-enter,
+  .backdrop-exit {
+    animation-duration: 0.01s;
+  }
+  button {
+    transition: none;
+  }
+}
+
+/* 短文点词：按钮必须像普通文本一样行内排布，不撑开词距 */
+.reading-word {
+  display: inline;
+  min-height: 0;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  vertical-align: baseline;
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000" />
+    <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
+         lives outside the space's routes and fails auth. -->
+    <link rel="icon" href="data:," />
+    <title>英语单词学习应用</title>
+    <script src="./src/main.tsx" type="module"></script>
+  </head>
+  <body>
+    <div data-generated-space-root="">
+      <!-- 加载兜底：JS 包未就绪（慢网/缓存失效）时不留灰白屏；
+           React 挂载后会替换这里的内容。超时未挂载则给出重试。 -->
+      <div
+        id="boot-fallback"
+        style="
+          min-height: 100dvh;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 16px;
+          padding: 24px;
+          text-align: center;
+          font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC',
+            'Microsoft YaHei', sans-serif;
+          background: #f2f2f7;
+          color: #3c3c43;
+        "
+      >
+        <p style="font-size: 16px; margin: 0">正在加载…</p>
+      </div>
+    </div>
+    <script>
+      window.setTimeout(function () {
+        var el = document.getElementById("boot-fallback");
+        if (!el) return;
+        el.innerHTML =
+          '<p style="font-size:17px;font-weight:600;margin:0;color:#000">加载超时</p>' +
+          '<p style="font-size:15px;margin:0;opacity:.65">可能是网络或缓存问题，学习进度不会丢。</p>' +
+          '<button type="button" onclick="window.location.reload()" ' +
+          'style="min-height:48px;padding:0 28px;border-radius:999px;border:none;' +
+          'background:#007aff;color:#fff;font-size:16px;font-weight:600">重新加载</button>';
+      }, 15000);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1394 @@
+{
+ "packId": "kokoro-af-heart-us-v1",
+ "version": 2,
+ "entries": 12362,
+ "fullCheckProblems": [],
+ "asr": {
+  "model": "faster-whisper tiny.en (int8)",
+  "sample": 260,
+  "exactMatch": 177,
+  "exactRate": 0.6808,
+  "mismatchClasses": {
+   "review-possible-true-error": 32,
+   "asr-near-spelling": 36,
+   "asr-partial-or-extra-word": 4,
+   "asr-short-word": 8,
+   "asr-article-or-plural": 3
+  },
+  "mismatches": [
+   {
+    "key": "volatile",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈvɑːlətaɪl/",
+    "heard": "valedile",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "arithmetic",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˌærɪθˈmetɪk/",
+    "heard": "arethmatic",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "protest",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/prəˈtest/",
+    "heard": "pretest",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "abdomen",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/æbˈdoʊmən/",
+    "heard": "abdulman",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "formidable",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈfɔːrmɪdəbl/",
+    "heard": "form it ably",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "vase",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/vɑːz/",
+    "heard": "vise",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "degenerate",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/dɪˈdʒenərət/",
+    "heard": "the generate",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "used",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/juːst/",
+    "heard": "yes",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "nausea",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈnɔːʒə/",
+    "heard": "nasha",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "defect",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/dɪˈfekt/",
+    "heard": "de fact",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "the",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ðiː/",
+    "heard": "the eye",
+    "match": false,
+    "class": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "for",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/fər/",
+    "heard": "for a",
+    "match": false,
+    "class": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "complement",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈkɑːmpləmənt/",
+    "heard": "compliment",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "desert",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/dɪˈzɜːrt/",
+    "heard": "dessert",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "insure",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ɪnˈʃɔːr/",
+    "heard": "in short",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "accent",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/əkˈsent/",
+    "heard": "excent",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "species",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈspiːsiːz/",
+    "heard": "let's be see you",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "toward",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/təˈwɔːrd/",
+    "heard": "to ward",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "missile",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈmɪsaɪl/",
+    "heard": "miss isle",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "debut",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈdeɪbjuː/",
+    "heard": "dabio",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "err",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/er/",
+    "heard": "there",
+    "match": false,
+    "class": "asr-short-word"
+   },
+   {
+    "key": "reuse",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˌriːˈjuːs/",
+    "heard": "are we use",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "grimace",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ɡrɪˈmeɪs/",
+    "heard": "gromase",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "leisure",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈleʒər/",
+    "heard": "alesia",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "ideological",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˌɪdiəˈlɑːdʒɪkl/",
+    "heard": "adi logically",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "to",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/tə/",
+    "heard": "two",
+    "match": false,
+    "class": "asr-short-word"
+   },
+   {
+    "key": "lawful",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈlɑːfl/",
+    "heard": "laughly",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "at",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ət/",
+    "heard": "and",
+    "match": false,
+    "class": "asr-short-word"
+   },
+   {
+    "key": "hawk",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/hɑːk/",
+    "heard": "huck",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "loth",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/loʊð/",
+    "heard": "no i",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "herb",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/hɜːrb/",
+    "heard": "herobie",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "overt",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈoʊvɜːrt/",
+    "heard": "oh avert",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "overrun",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈoʊvərˌrʌn/",
+    "heard": "elvren",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "hold a meeting",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/hoʊld ə ˈmiːtɪŋ/",
+    "heard": "hold the meeting",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "attach to",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/əˈtætʃ tuː/",
+    "heard": "attach to be",
+    "match": false,
+    "class": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "vote for",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/voʊt fɔr/",
+    "heard": "vote for it",
+    "match": false,
+    "class": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "too much",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/tuː mʌtʃ/",
+    "heard": "to much",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "enable to",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/ɪˈneɪbl tuː/",
+    "heard": "enable two",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "it remains to be seen whether",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/ɪt rɪˈmeɪnz tə bi siːn ˈweðər/",
+    "heard": "it remains to be seen weather",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "fall out",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/fɔːl aʊt/",
+    "heard": "fallout",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "differ in",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/ˈdɪfər ɪn/",
+    "heard": "different",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "play a role in",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/pleɪ ə roʊl ɪn/",
+    "heard": "play a roll in",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "whether or",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/ˈweðər ɔr/",
+    "heard": "weather or",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "infertility",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌɪnfərˈtɪləti/",
+    "heard": "in fertility",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "rear",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/rɪr/",
+    "heard": "we're here",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "clavichord",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈklævɪkɔːrd/",
+    "heard": "clavicord",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "dare",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/der/",
+    "heard": "derek",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "mat",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/mæt/",
+    "heard": "matt",
+    "match": false,
+    "class": "asr-short-word"
+   },
+   {
+    "key": "nuance",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈnuːɑːns/",
+    "heard": "new ones",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "dispirit",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/dɪˈspɪrɪt/",
+    "heard": "to spirit",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "dissolution",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌdɪsəˈluːʃn/",
+    "heard": "disillusioned",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "salability",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌseɪləˈbɪləti/",
+    "heard": "salabilities",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "hardened",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈhɑːrdnd/",
+    "heard": "cardenhead",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "shutters",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈʃʌtərz/",
+    "heard": "shatters",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "minimize",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈmɪnɪmaɪz/",
+    "heard": "then i'm eyes",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "clothes",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/kloʊðz/",
+    "heard": "cloas",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "detrimental",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌdetrɪˈmentl/",
+    "heard": "detrimal",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "coloured",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈkʌlərd/",
+    "heard": "colored",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "immensity",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ɪˈmensəti/",
+    "heard": "amensity",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "of",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ʌv/",
+    "heard": "i've",
+    "match": false,
+    "class": "asr-short-word"
+   },
+   {
+    "key": "tumour",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈtuːmər/",
+    "heard": "two more",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "burdensome",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈbɜːrdənsəm/",
+    "heard": "burden some",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "span",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/spæn/",
+    "heard": "spans",
+    "match": false,
+    "class": "asr-article-or-plural"
+   },
+   {
+    "key": "elsewhere",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌelsˈwer/",
+    "heard": "i'll swear",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "infinity",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ɪnˈfɪnəti/",
+    "heard": "infiniti",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "drawback",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈdrɔːbæk/",
+    "heard": "draw back",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "chore",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/tʃɔːr/",
+    "heard": "chores",
+    "match": false,
+    "class": "asr-article-or-plural"
+   },
+   {
+    "key": "lid",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/lɪd/",
+    "heard": "let's",
+    "match": false,
+    "class": "asr-short-word"
+   },
+   {
+    "key": "pallet",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈpælət/",
+    "heard": "palette",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "synonym",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈsɪnənɪm/",
+    "heard": "synonyms",
+    "match": false,
+    "class": "asr-article-or-plural"
+   },
+   {
+    "key": "banknote",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈbæŋknoʊt/",
+    "heard": "bank note",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "nuisance",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈnuːsns/",
+    "heard": "new sense",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "plaza",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈplæzə/",
+    "heard": "plasic",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "dna",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌdiː en ˈeɪ/",
+    "heard": "d a",
+    "match": false,
+    "class": "asr-short-word"
+   },
+   {
+    "key": "suit",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/suːt/",
+    "heard": "see you next time",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "timber",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈtɪmbər/",
+    "heard": "timbert",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "extradite",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈekstrədaɪt/",
+    "heard": "extra dight",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "show",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ʃoʊ/",
+    "heard": "shall i let you",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "gem",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/dʒem/",
+    "heard": "jam it",
+    "match": false,
+    "class": "asr-short-word"
+   },
+   {
+    "key": "wither",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈwɪðər/",
+    "heard": "with air",
+    "match": false,
+    "class": "asr-near-spelling"
+   },
+   {
+    "key": "dismantle",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/dɪsˈmæntl/",
+    "heard": "dismount one",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "hairstyle",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈherstaɪl/",
+    "heard": "here's style",
+    "match": false,
+    "class": "review-possible-true-error"
+   },
+   {
+    "key": "fluctuate",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈflʌktʃueɪt/",
+    "heard": "fluxuate",
+    "match": false,
+    "class": "asr-near-spelling"
+   }
+  ],
+  "note": "Isolated-word ASR is a flagging signal; short function words and homophones mismatch even for correct audio. Mismatches are classified: asr-* = recogniser weakness (article/plural, partial, short word, near spelling, empty); review-possible-true-error = needs listening review. Compare with gate/baseline in word-audio-report.json."
+ },
+ "asrBase": {
+  "model": "faster-whisper base.en (int8)",
+  "sample": 260,
+  "exactMatch": 182,
+  "exactRate": 0.7,
+  "tinyMismatchBaseMatch": 27,
+  "bothMismatch": [
+   {
+    "key": "abdomen",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/æbˈdoʊmən/",
+    "heard": "abdulman",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "abdorman",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "formidable",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈfɔːrmɪdəbl/",
+    "heard": "form it ably",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "form it abi",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "vase",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/vɑːz/",
+    "heard": "vise",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "goodbye",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "nausea",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈnɔːʒə/",
+    "heard": "nasha",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "naja",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "the",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ðiː/",
+    "heard": "the eye",
+    "match": false,
+    "class": "asr-partial-or-extra-word",
+    "heardBase": "they",
+    "classBase": "asr-short-word"
+   },
+   {
+    "key": "for",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/fər/",
+    "heard": "for a",
+    "match": false,
+    "class": "asr-partial-or-extra-word",
+    "heardBase": "for a",
+    "classBase": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "complement",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈkɑːmpləmənt/",
+    "heard": "compliment",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "compliment",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "desert",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/dɪˈzɜːrt/",
+    "heard": "dessert",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "dessert",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "insure",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ɪnˈʃɔːr/",
+    "heard": "in short",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "ensure",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "species",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈspiːsiːz/",
+    "heard": "let's be see you",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "aspisia",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "err",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/er/",
+    "heard": "there",
+    "match": false,
+    "class": "asr-short-word",
+    "heardBase": "there",
+    "classBase": "asr-short-word"
+   },
+   {
+    "key": "reuse",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˌriːˈjuːs/",
+    "heard": "are we use",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "a reuse",
+    "classBase": "asr-article-or-plural"
+   },
+   {
+    "key": "grimace",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ɡrɪˈmeɪs/",
+    "heard": "gromase",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "gremace",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "leisure",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈleʒər/",
+    "heard": "alesia",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "malaysia",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "ideological",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˌɪdiəˈlɑːdʒɪkl/",
+    "heard": "adi logically",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "ideologically",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "to",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/tə/",
+    "heard": "two",
+    "match": false,
+    "class": "asr-short-word",
+    "heardBase": "two",
+    "classBase": "asr-short-word"
+   },
+   {
+    "key": "lawful",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈlɑːfl/",
+    "heard": "laughly",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "loughly",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "at",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ət/",
+    "heard": "and",
+    "match": false,
+    "class": "asr-short-word",
+    "heardBase": "and",
+    "classBase": "asr-short-word"
+   },
+   {
+    "key": "hawk",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/hɑːk/",
+    "heard": "huck",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "huck",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "loth",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/loʊð/",
+    "heard": "no i",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "no i",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "herb",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/hɜːrb/",
+    "heard": "herobie",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "harabi",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "overt",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈoʊvɜːrt/",
+    "heard": "oh avert",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "oh avert",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "overrun",
+    "kind": "word",
+    "variant": 1,
+    "ipa": "/ˈoʊvərˌrʌn/",
+    "heard": "elvren",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "over and",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "attach to",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/əˈtætʃ tuː/",
+    "heard": "attach to be",
+    "match": false,
+    "class": "asr-partial-or-extra-word",
+    "heardBase": "attached to be",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "vote for",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/voʊt fɔr/",
+    "heard": "vote for it",
+    "match": false,
+    "class": "asr-partial-or-extra-word",
+    "heardBase": "vote for a",
+    "classBase": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "too much",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/tuː mʌtʃ/",
+    "heard": "to much",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "too much too much",
+    "classBase": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "enable to",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/ɪˈneɪbl tuː/",
+    "heard": "enable two",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "enable",
+    "classBase": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "it remains to be seen whether",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/ɪt rɪˈmeɪnz tə bi siːn ˈweðər/",
+    "heard": "it remains to be seen weather",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "it remains to be seen weather",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "differ in",
+    "kind": "chunk",
+    "variant": 0,
+    "ipa": "/ˈdɪfər ɪn/",
+    "heard": "different",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "different",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "infertility",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌɪnfərˈtɪləti/",
+    "heard": "in fertility",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "in fertility and",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "clavichord",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈklævɪkɔːrd/",
+    "heard": "clavicord",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "clavicord",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "dare",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/der/",
+    "heard": "derek",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "dared",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "mat",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/mæt/",
+    "heard": "matt",
+    "match": false,
+    "class": "asr-short-word",
+    "heardBase": "matt",
+    "classBase": "asr-short-word"
+   },
+   {
+    "key": "dispirit",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/dɪˈspɪrɪt/",
+    "heard": "to spirit",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "dispirate",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "salability",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌseɪləˈbɪləti/",
+    "heard": "salabilities",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "sail abilities",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "hardened",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈhɑːrdnd/",
+    "heard": "cardenhead",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "pardon",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "shutters",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈʃʌtərz/",
+    "heard": "shatters",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "shatters",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "clothes",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/kloʊðz/",
+    "heard": "cloas",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "claws",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "detrimental",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˌdetrɪˈmentl/",
+    "heard": "detrimal",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "detramel",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "coloured",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈkʌlərd/",
+    "heard": "colored",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "colored",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "immensity",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ɪˈmensəti/",
+    "heard": "amensity",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "emancity",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "of",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ʌv/",
+    "heard": "i've",
+    "match": false,
+    "class": "asr-short-word",
+    "heardBase": "of all of us",
+    "classBase": "asr-partial-or-extra-word"
+   },
+   {
+    "key": "tumour",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈtuːmər/",
+    "heard": "two more",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "tumor",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "burdensome",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈbɜːrdənsəm/",
+    "heard": "burden some",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "burden some",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "span",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/spæn/",
+    "heard": "spans",
+    "match": false,
+    "class": "asr-article-or-plural",
+    "heardBase": "spans",
+    "classBase": "asr-article-or-plural"
+   },
+   {
+    "key": "chore",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/tʃɔːr/",
+    "heard": "chores",
+    "match": false,
+    "class": "asr-article-or-plural",
+    "heardBase": "chores",
+    "classBase": "asr-article-or-plural"
+   },
+   {
+    "key": "lid",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/lɪd/",
+    "heard": "let's",
+    "match": false,
+    "class": "asr-short-word",
+    "heardBase": "let's",
+    "classBase": "asr-short-word"
+   },
+   {
+    "key": "pallet",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈpælət/",
+    "heard": "palette",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "palette",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "synonym",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈsɪnənɪm/",
+    "heard": "synonyms",
+    "match": false,
+    "class": "asr-article-or-plural",
+    "heardBase": "synonyms",
+    "classBase": "asr-article-or-plural"
+   },
+   {
+    "key": "suit",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/suːt/",
+    "heard": "see you next time",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "see you next time",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "timber",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈtɪmbər/",
+    "heard": "timbert",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "timbert",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "extradite",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈekstrədaɪt/",
+    "heard": "extra dight",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "extra night",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "show",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ʃoʊ/",
+    "heard": "shall i let you",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "shosh",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "wither",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈwɪðər/",
+    "heard": "with air",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "with their",
+    "classBase": "review-possible-true-error"
+   },
+   {
+    "key": "dismantle",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/dɪsˈmæntl/",
+    "heard": "dismount one",
+    "match": false,
+    "class": "review-possible-true-error",
+    "heardBase": "dismant on",
+    "classBase": "asr-near-spelling"
+   },
+   {
+    "key": "fluctuate",
+    "kind": "word",
+    "variant": 0,
+    "ipa": "/ˈflʌktʃueɪt/",
+    "heard": "fluxuate",
+    "match": false,
+    "class": "asr-near-spelling",
+    "heardBase": "fluxuate",
+    "classBase": "asr-near-spelling"
+   }
+  ]
+ }
+}

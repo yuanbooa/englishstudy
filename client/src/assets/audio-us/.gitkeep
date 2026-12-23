@@ -1,0 +1,3 @@
+# 美音音频包分片（manifest.bin + shard-00..15.bin，约 26MB 二进制）未入库。
+# 重新生成：python3 scripts/generate-word-audio.py（见 README / DATA-PLAN）。
+# client/src/word-audio-assets.ts 按此目录文件名引用分片。

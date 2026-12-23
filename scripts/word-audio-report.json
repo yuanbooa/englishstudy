@@ -1,0 +1,50 @@
+{
+ "packId": "kokoro-af-heart-us-v1",
+ "version": 2,
+ "model": "kokoro-v1.0.fp16.onnx",
+ "modelSha256": "c1610a859f3bdea01107e73e50100685af38fff88f5cd8e5c56df109ec880204",
+ "generationGraph": "kokoro-fp16-dur.onnx",
+ "generationGraphNote": "official fp16 graph with existing /encoder/Round_output_0 (pred_dur) exposed as second output; initializer hash identical to official file, audio bit-identical on probe; no quantisation/distillation",
+ "voice": "af_heart",
+ "counts": {
+  "words": 11000,
+  "variants": 262,
+  "chunks": 1100,
+  "entries": 12362
+ },
+ "totalBytes": 25266430,
+ "shards": 16,
+ "phonemeFed": 12362,
+ "batchGenerated": 11587,
+ "singleGenerated": 775,
+ "phonemeRate": 1.0,
+ "fallbacks": [],
+ "durationMs": {
+  "wordMin": 189,
+  "wordMax": 1267,
+  "chunkMin": 316,
+  "chunkMax": 1627
+ },
+ "peakRange": [
+  0.5606,
+  0.891
+ ],
+ "rmsRange": [
+  0.0502,
+  0.3799
+ ],
+ "generationSeconds": 930.1,
+ "generationMethod": "List batches (entries joined as sentences, split by pred_dur) for regular entries; single generation for variants/proper nouns/abbreviations and QC failures. Official fp16 weights, no quantisation.",
+ "generationWallTime": "~2h05m active generation on 1.5-core cell (07:14-09:27 CST incl. two service-restart resumes; generationSeconds is only the final resume segment)",
+ "rejectedV1": "v1 generated with self-made static QDQ int8 graph (kokoro-qdq-dur.onnx): tiny.en 260-sample exact 88/260, 30-word subset 6/30 vs fp16 singles 20/30. Rejected and replaced by this v2.",
+ "gate": {
+  "subset30": "fp16 list-batch 23/30, fp16 singles 20/30, official int8 singles 20/30 (tiny.en, same harness)",
+  "sample260PreGeneration": "fp16 method regenerated sample: tiny.en exact 181/260 vs v1 88/260",
+  "timing": "fp16 list-batch 0.39s/entry synthesis; official int8 single 1.21s/entry; fp16 single ~1.3-1.6s/entry"
+ },
+ "qc": {
+  "fullChecks": "12362 entries: shard size/SHA-256, Ogg header, entry offset/hash, duration range — 0 problems (scripts/qc-word-audio.py)",
+  "asr260": "tiny.en exact 177/260 (68.1%) vs v1 88/260 (33.9%); base.en exact 182/260 (70.0%); mismatch classes and both-mismatch list in scripts/word-audio-qc.json",
+  "mismatchReview": "83 tiny mismatches: 51 classified ASR weakness (near-spelling 36, short-word 8, partial/extra 4, article/plural 3), 32 flagged review; of those, most are homophone/spelling variants (pallet/palette, tumour/tumor, insure/ensure) or isolated-word ASR failures that reproduce with single fp16 generation (show, loth, herb). No systematic pronunciation defect found."
+ }
+}
